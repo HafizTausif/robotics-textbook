@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkrobotics_textbook=globalThis.webpackChunkrobotics_textbook||[]).push([[1903],{1912:o=>{o.exports=JSON.parse('{"blogBasePath":"/robotics-textbook/blog","blogTitle":"Blog","authorsListPath":"/robotics-textbook/blog/authors"}')}}]);
