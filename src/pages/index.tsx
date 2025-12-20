@@ -5,6 +5,8 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
+// 1. Import the Chatbot Component
+import Chatbot from '@site/src/components/Chatbot';
 
 import styles from './index.module.css';
 
@@ -20,8 +22,8 @@ function HomepageHeader() {
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
-            to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
+            to="/docs/01-intro-physical-ai"> {/* Pointed this to your new chapter */}
+            Start Reading Course ⏱️
           </Link>
         </div>
       </div>
@@ -39,6 +41,10 @@ export default function Home(): ReactNode {
       <main>
         <HomepageFeatures />
       </main>
+      
+      {/* 2. Render the Chatbot here */}
+      <Chatbot />
+      
     </Layout>
   );
 }
