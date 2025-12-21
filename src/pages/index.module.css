@@ -8,12 +8,27 @@
   text-align: center;
   position: relative;
   overflow: hidden;
+  /* Apply diagonal gradient from custom.css for dark mode */
+  background: var(--ifm-hero-background-color, linear-gradient(to bottom right, var(--ifm-background-color), #330000));
 }
 
 @media screen and (max-width: 996px) {
   .heroBanner {
     padding: 2rem;
   }
+}
+
+.heroTitle {
+  font-size: 4rem; /* Large font size */
+  font-weight: 800; /* Bold */
+  color: #ffffff; /* White text */
+  margin-bottom: 1rem;
+}
+
+.heroSubtitle {
+  font-size: 1.5rem;
+  color: #e0e0e0; /* Light gray for signature */
+  margin-bottom: 2rem;
 }
 
 .buttons {

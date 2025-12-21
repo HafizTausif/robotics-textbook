@@ -18,3 +18,10 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Ignore the chatbot venv and secrets
+backend/robotics-chatbot/.env
+backend/robotics-chatbot/venv/
+backend/robotics-chatbot/__pycache__/
+*.env
+venv/
